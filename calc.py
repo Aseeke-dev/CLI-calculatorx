@@ -38,7 +38,10 @@ def logarithm(x, base=10):
     print(f'Calculating logarithm of {x} with base {base}')
     return math.log(x, base)
 
-COMMANDS = {'add': add, 'sub': sub, 'mult': mult, 'div': div, 'avg': avg, 'root': root, 'logarithm':logarithm}
+def power(x, y):
+    return x**y
+
+COMMANDS = {'add': add, 'sub': sub, 'mult': mult, 'div': div, 'avg': avg, 'root': root, 'logarithm':logarithm, 'power': power}
 
 def main():
     if len(sys.argv) < 4:
